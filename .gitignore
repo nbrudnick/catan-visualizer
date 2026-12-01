@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Heavy media & model weights (store in Google Drive instead)
+*.mp4
+*.mov
+*.avi
+*.pt
+*.pth
+*.ckpt
+outputs/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/
