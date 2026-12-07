@@ -1,0 +1,392 @@
+{
+  "keyframes": [
+    {
+      "kf_id": 0,
+      "time_sec": 0.0,
+      "file": "kf_000_f000000.png",
+      "roads": {},
+      "settlements": {}
+    },
+    {
+      "kf_id": 1,
+      "time_sec": 82.4,
+      "file": "kf_001_f002472.png",
+      "roads": {},
+      "settlements": {}
+    },
+    {
+      "kf_id": 2,
+      "time_sec": 101.4,
+      "file": "kf_002_f003042.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.121,
+          "piece_sim": 0.6849,
+          "u_v": [
+            20,
+            21
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.2162,
+          "piece_sim": 0.6839,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.1854,
+          "piece_sim": 0.694,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        }
+      }
+    },
+    {
+      "kf_id": 3,
+      "time_sec": 122.0,
+      "file": "kf_003_f003660.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.121,
+          "piece_sim": 0.6849,
+          "u_v": [
+            20,
+            21
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.3521,
+          "piece_sim": 0.7232,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.1854,
+          "piece_sim": 0.694,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        }
+      }
+    },
+    {
+      "kf_id": 4,
+      "time_sec": 145.8,
+      "file": "kf_004_f004374.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.121,
+          "piece_sim": 0.6849,
+          "u_v": [
+            20,
+            21
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.3521,
+          "piece_sim": 0.7232,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.1854,
+          "piece_sim": 0.694,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        }
+      }
+    },
+    {
+      "kf_id": 5,
+      "time_sec": 164.6,
+      "file": "kf_005_f004938.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.121,
+          "piece_sim": 0.6849,
+          "u_v": [
+            20,
+            21
+          ]
+        },
+        "4": {
+          "type": "road",
+          "player": "blue",
+          "margin": 0.177,
+          "piece_sim": 0.6884,
+          "u_v": [
+            1,
+            14
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.3521,
+          "piece_sim": 0.7232,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.1854,
+          "piece_sim": 0.694,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        }
+      }
+    },
+    {
+      "kf_id": 6,
+      "time_sec": 204.8,
+      "file": "kf_006_f006144.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.121,
+          "piece_sim": 0.6849,
+          "u_v": [
+            20,
+            21
+          ]
+        },
+        "4": {
+          "type": "road",
+          "player": "blue",
+          "margin": 0.177,
+          "piece_sim": 0.6884,
+          "u_v": [
+            1,
+            14
+          ]
+        },
+        "54": {
+          "type": "road",
+          "player": "orange",
+          "margin": 0.2125,
+          "piece_sim": 0.8077,
+          "u_v": [
+            38,
+            39
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.3521,
+          "piece_sim": 0.7232,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.208,
+          "piece_sim": 0.6416,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        },
+        "19": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.1442,
+          "piece_sim": 0.7003,
+          "xy": [
+            434.49,
+            474.12
+          ]
+        },
+        "38": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.1267,
+          "piece_sim": 0.6496,
+          "xy": [
+            357.16,
+            680.39
+          ]
+        }
+      }
+    },
+    {
+      "kf_id": 7,
+      "time_sec": 273.8,
+      "file": "kf_007_f008214.png",
+      "roads": {
+        "30": {
+          "type": "road",
+          "player": "red",
+          "margin": 0.4568,
+          "piece_sim": 1.0,
+          "u_v": [
+            20,
+            21
+          ]
+        },
+        "4": {
+          "type": "road",
+          "player": "blue",
+          "margin": 0.177,
+          "piece_sim": 0.6884,
+          "u_v": [
+            1,
+            14
+          ]
+        },
+        "54": {
+          "type": "road",
+          "player": "orange",
+          "margin": 0.3066,
+          "piece_sim": 1.0,
+          "u_v": [
+            38,
+            39
+          ]
+        },
+        "3": {
+          "type": "road",
+          "player": "blue",
+          "margin": 0.3739,
+          "piece_sim": 1.0,
+          "u_v": [
+            1,
+            2
+          ]
+        },
+        "29": {
+          "type": "road",
+          "player": "orange",
+          "margin": 0.2867,
+          "piece_sim": 1.0,
+          "u_v": [
+            19,
+            29
+          ]
+        },
+        "23": {
+          "type": "road",
+          "player": "orange",
+          "margin": 0.2777,
+          "piece_sim": 1.0,
+          "u_v": [
+            15,
+            16
+          ]
+        }
+      },
+      "settlements": {
+        "15": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.5052,
+          "piece_sim": 1.0,
+          "xy": [
+            298.75,
+            468.74
+          ]
+        },
+        "21": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.5045,
+          "piece_sim": 1.0,
+          "xy": [
+            570.8,
+            479.52
+          ]
+        },
+        "19": {
+          "type": "settlement",
+          "player": "orange",
+          "margin": 0.5163,
+          "piece_sim": 1.0,
+          "xy": [
+            434.49,
+            474.12
+          ]
+        },
+        "38": {
+          "type": "settlement",
+          "player": "red",
+          "margin": 0.4828,
+          "piece_sim": 1.0,
+          "xy": [
+            357.16,
+            680.39
+          ]
+        },
+        "32": {
+          "type": "settlement",
+          "player": "blue",
+          "margin": 0.4718,
+          "piece_sim": 1.0,
+          "xy": [
+            494.88,
+            603.6
+          ]
+        },
+        "1": {
+          "type": "settlement",
+          "player": "blue",
+          "margin": 0.3654,
+          "piece_sim": 1.0,
+          "xy": [
+            372.41,
+            341.03
+          ]
+        }
+      }
+    }
+  ]
+}

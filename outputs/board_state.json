@@ -1,0 +1,235 @@
+{
+  "tiles": [
+    {
+      "id": 0,
+      "q": 0,
+      "r": -2,
+      "resource": "Wheat",
+      "confidence": 1.68,
+      "source": "sam2",
+      "center_px": [
+        352.0,
+        243.65648047980613
+      ]
+    },
+    {
+      "id": 1,
+      "q": 1,
+      "r": -2,
+      "resource": "Brick",
+      "confidence": 0.81,
+      "source": "sam2",
+      "center_px": [
+        500.0,
+        243.65648047980613
+      ]
+    },
+    {
+      "id": 2,
+      "q": 2,
+      "r": -2,
+      "resource": "Brick",
+      "confidence": 2.32,
+      "source": "sam2",
+      "center_px": [
+        648.0,
+        243.65648047980613
+      ]
+    },
+    {
+      "id": 3,
+      "q": -1,
+      "r": -1,
+      "resource": "Wheat",
+      "confidence": 1.74,
+      "source": "sam2",
+      "center_px": [
+        278.0,
+        371.82824023990304
+      ]
+    },
+    {
+      "id": 4,
+      "q": 0,
+      "r": -1,
+      "resource": "Brick",
+      "confidence": 0.91,
+      "source": "sam2",
+      "center_px": [
+        426.0,
+        371.82824023990304
+      ]
+    },
+    {
+      "id": 5,
+      "q": 1,
+      "r": -1,
+      "resource": "Sheep",
+      "confidence": 1.77,
+      "source": "sam2",
+      "center_px": [
+        574.0,
+        371.82824023990304
+      ]
+    },
+    {
+      "id": 6,
+      "q": 2,
+      "r": -1,
+      "resource": "Desert",
+      "confidence": 1.32,
+      "source": "sam2",
+      "center_px": [
+        722.0,
+        371.82824023990304
+      ]
+    },
+    {
+      "id": 7,
+      "q": -2,
+      "r": 0,
+      "resource": "Wood",
+      "confidence": 0.61,
+      "source": "sam2",
+      "center_px": [
+        204.0,
+        500.0
+      ]
+    },
+    {
+      "id": 8,
+      "q": -1,
+      "r": 0,
+      "resource": "Wood",
+      "confidence": 1.27,
+      "source": "sam2",
+      "center_px": [
+        352.0,
+        500.0
+      ]
+    },
+    {
+      "id": 9,
+      "q": 0,
+      "r": 0,
+      "resource": "Ore",
+      "confidence": 0.79,
+      "source": "sam2",
+      "center_px": [
+        500.0,
+        500.0
+      ]
+    },
+    {
+      "id": 10,
+      "q": 1,
+      "r": 0,
+      "resource": "Ore",
+      "confidence": 1.78,
+      "source": "sam2",
+      "center_px": [
+        648.0,
+        500.0
+      ]
+    },
+    {
+      "id": 11,
+      "q": 2,
+      "r": 0,
+      "resource": "Ore",
+      "confidence": 0.44,
+      "source": "sam2",
+      "center_px": [
+        796.0,
+        500.0
+      ]
+    },
+    {
+      "id": 12,
+      "q": -2,
+      "r": 1,
+      "resource": "Sheep",
+      "confidence": 1.72,
+      "source": "sam2",
+      "center_px": [
+        278.0,
+        628.171759760097
+      ]
+    },
+    {
+      "id": 13,
+      "q": -1,
+      "r": 1,
+      "resource": "Wood",
+      "confidence": 2.18,
+      "source": "sam2",
+      "center_px": [
+        426.0,
+        628.171759760097
+      ]
+    },
+    {
+      "id": 14,
+      "q": 0,
+      "r": 1,
+      "resource": "Sheep",
+      "confidence": 2.42,
+      "source": "sam2",
+      "center_px": [
+        574.0,
+        628.171759760097
+      ]
+    },
+    {
+      "id": 15,
+      "q": 1,
+      "r": 1,
+      "resource": "Wheat",
+      "confidence": 1.84,
+      "source": "sam2",
+      "center_px": [
+        722.0,
+        628.171759760097
+      ]
+    },
+    {
+      "id": 16,
+      "q": -2,
+      "r": 2,
+      "resource": "Wheat",
+      "confidence": 2.49,
+      "source": "sam2",
+      "center_px": [
+        352.0,
+        756.3435195201939
+      ]
+    },
+    {
+      "id": 17,
+      "q": -1,
+      "r": 2,
+      "resource": "Wood",
+      "confidence": 2.89,
+      "source": "sam2",
+      "center_px": [
+        500.0,
+        756.3435195201939
+      ]
+    },
+    {
+      "id": 18,
+      "q": 0,
+      "r": 2,
+      "resource": "Sheep",
+      "confidence": 2.28,
+      "source": "sam2",
+      "center_px": [
+        648.0,
+        756.3435195201939
+      ]
+    }
+  ],
+  "settlements": [],
+  "cities": [],
+  "roads": []
+}
